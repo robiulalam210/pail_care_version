@@ -4,7 +4,7 @@
     "data": {
         "app_name": "দোকান খাতা",
         "package_name": "com.meherin.dokankhata",
-        "play_store_version": "1.1.0+11",
+        "play_store_version": "1.1.1+12",
         "app_store_version": "1.1.0",
         "microsoft_store_version": "1.0.0+1",
         "force_update": true,
@@ -17,7 +17,7 @@
         "created_at": "2025-02-03T17:42:59.201130+06:00",
         "updated_at": "2025-02-03T17:42:59.201130+06:00",
         "created_by": "meherin.meherinMart@gmail.com",
-        "update_message": "নতুন সংস্করণে: স্টকের হিসাব চালু/বন্ধ করার সুবিধা (বন্ধ রাখলে স্টক না লিখেই বিক্রি), খোলা মালের নতুন সাইজ (২৫০ গ্রাম, ২৫ কেজি বস্তা, ১ মণ), ডার্ক মোডে পরিষ্কার লগইন পাতা আর স্লো নেটেও দ্রুত কাজ। আপডেট করে নিন।",
+        "update_message": "নতুন সংস্করণে: ক্রয় বাতিল, এডিট ও মাল ফেরত এখন ইনভয়েস থেকেই, আর বাকি খাতায় ভুল এন্ট্রি মোছা যায়। আপডেট করে নিন।",
         "updated_by": null
     }
 }
