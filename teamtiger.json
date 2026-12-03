@@ -1,0 +1,14 @@
+{
+    "app_name": "Team Tiger Scorer",
+    "package_name": "com.teamtiger.scorer",
+    "play_store_version": "0.8.0+8",
+    "app_store_version": "0.8.0+8",
+    "microsoft_store_version": "0.8.0+8",
+    "force_update": false,
+    "is_pause": false,
+    "app_icon": "team_tiger_scorer_icon.png",
+    "play_store_link": "https://play.google.com/store/apps/details?id=com.teamtiger.scorer",
+    "app_store_link": null,
+    "microsoft_store_link": null,
+    "update_message": "নতুন সংস্করণে Google লগইন, ক্লাউড ব্যাকআপ, অফলাইন ব্যাকআপ/রিস্টোর, Undo-এর পর Redo এবং আরও হালকা ও পরিষ্কার ডিজাইন যোগ করা হয়েছে।"
+}
