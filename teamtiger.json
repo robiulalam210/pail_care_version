@@ -1,8 +1,8 @@
 {
     "app_name": "Team Tiger Scorer",
     "package_name": "com.teamtiger.scorer",
-    "play_store_version": "1.0.1+2",
-    "app_store_version": "0.8.0+8",
+    "play_store_version": "1.0.0+1",
+    "app_store_version":  "1.0.0+1",
     "microsoft_store_version": "0.8.0+8",
     "force_update": false,
     "is_pause": false,
