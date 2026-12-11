@@ -17,8 +17,7 @@
         "created_at": "2025-02-03T17:42:59.201130+06:00",
         "updated_at": "2025-02-03T17:42:59.201130+06:00",
         "created_by": "meherin.meherinMart@gmail.com",
-      "update_message": "নতুন খরচের ফর্ম, লেবার টাকা-অগ্রিম-কাজ বাটন ও হাজিরায় একাধিক হাজিরা যোগ হয়েছে। UI ডিজাইন ও গতি উন্নত করা হয়েছে।",
-
+"update_message": "New update: easier menu with search and recently opened items. In Labour payment, see how much each worker is due now and what will be left after you pay. Please update now.",
         "updated_by": null
     }
 }
