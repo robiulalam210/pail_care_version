@@ -4,7 +4,7 @@
     "data": {
         "app_name": "Pocket Hisab",
         "package_name": "com.meherin.pockethisab",
-        "play_store_version": "1.1.1+12",
+        "play_store_version": "1.1.3+14",
         "app_store_version": "1.1.0",
         "microsoft_store_version": "1.0.0+1",
         "force_update": true,
@@ -17,7 +17,7 @@
         "created_at": "2025-02-03T17:42:59.201130+06:00",
         "updated_at": "2025-02-03T17:42:59.201130+06:00",
         "created_by": "meherin.meherinMart@gmail.com",
-        "update_message": "A new version of Pocket Hisab is ready. Make purchase orders and supplier bills from your phone, add a new material right inside the order, and sign in with your phone number or e-mail. One tap now saves only once. Please update to continue.",    
+        "update_message":"New update: easier passwords, names and numbers from your phonebook, picture guides on every page and packages by business size. Update now.",  
         "updated_by": null
     }
 }
