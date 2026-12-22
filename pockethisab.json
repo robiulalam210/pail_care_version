@@ -7,7 +7,7 @@
         "play_store_version": "1.1.5+16",
         "app_store_version": "1.1.0",
         "microsoft_store_version": "1.0.0+1",
-        "force_update": true,
+        "force_update":false,
         "is_pause": false,
         "app_icon": "20250126174259-45295b47.png",
         "play_store_link": "https://play.google.com/store/apps/details?id=com.meherin.pockethisab",
